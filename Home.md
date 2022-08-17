@@ -1,1 +1,1 @@
-Welcome to the wanted-pre-onboarding-challenge-fe-1 wiki!
+위키에 오신 것을 환영합니다!😊  
